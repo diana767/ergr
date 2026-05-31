@@ -1,0 +1,54 @@
+﻿<Page x:Class="WpfApp10.Pages.AddEdditProductPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:WpfApp10.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AddEdditProductPage"
+      Background="White">
+
+    <Grid>
+        <ScrollViewer>
+            
+            <StackPanel Width="250" >
+                <TextBlock Text="{Binding NameStr}" Margin="10" FontSize="20"></TextBlock>
+                <TextBlock Text="Id" Margin="10"></TextBlock>
+                <TextBox x:Name="IdBox"></TextBox>
+
+                <TextBlock Text="Фото товара:" Margin="10"></TextBlock>
+                <StackPanel>
+                    <Image Height="80" Width="80" x:Name="ImagesBox"></Image>
+                    <Button Width="130" Click="SaveImages" Content="Выбрать фото"></Button>
+                </StackPanel>
+                
+                <TextBlock Text="Наименование товара:" Margin="10"></TextBlock>
+                <TextBox x:Name="NameTovarBox"></TextBox>
+                <TextBlock Text="Описание товара:" Margin="10"></TextBlock>
+                <TextBox x:Name="OpisanieBox"></TextBox>
+                <TextBlock Text="Скидка:" Margin="10"></TextBlock>
+                <TextBox x:Name="SaleBox" Text="0"></TextBox>
+                <TextBlock Text="Цена:" Margin="10"></TextBlock>
+                <TextBox x:Name="PriceBox"></TextBox>
+                <TextBlock Text="Количество на складе:" Margin="10"></TextBlock>
+                <TextBox x:Name="KolSkladBox"></TextBox>
+
+                <TextBlock Text="Категория товара:" Margin="10"></TextBlock>
+                <ComboBox x:Name="CategoryBox" DisplayMemberPath="Category1" SelectedValuePath="IdCategory"></ComboBox>
+
+                <TextBlock Text="Производитель:" Margin="10"></TextBlock>
+                <ComboBox x:Name="ProizBox" DisplayMemberPath="Name" SelectedValuePath="IdProiz"></ComboBox>
+
+                <TextBlock Text="Поставщик:" Margin="10"></TextBlock>
+                <ComboBox x:Name="PostavBox" DisplayMemberPath="Name" SelectedValuePath="IdPost"></ComboBox>
+
+                <TextBlock Text="Единица измерения:" Margin="10"></TextBlock>
+                <ComboBox x:Name="EdIzmBox" DisplayMemberPath="EdIzm1" SelectedValuePath="IdEdIzm"></ComboBox>
+
+                <Button Content="Сохранить" Margin="10"  Click="SaveBtn"></Button>
+                <Button Content="Назад" Margin="10" Click="NazadBtn" ></Button>
+            </StackPanel>
+        </ScrollViewer>
+    </Grid>
+</Page>
